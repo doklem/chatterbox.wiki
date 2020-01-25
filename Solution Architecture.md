@@ -1,5 +1,3 @@
-# Solution Architecture
-
 Chatterbox uses a [client-server architecture](https://en.wikipedia.org/wiki/Client–server_model) as illustrated on this picture from wikipedia.
 
 ![alt text](https://upload.wikimedia.org/wikipedia/commons/c/c9/Client-server-model.svg "Client-server architecture")

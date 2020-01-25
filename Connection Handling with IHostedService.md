@@ -1,5 +1,3 @@
-# Connection Handling with an IHostedService
-
 Following the [multitier architecture](https://en.wikipedia.org/wiki/Multitier_architecture), the usage of [SignalR](https://dotnet.microsoft.com/apps/aspnet/signalr) is only known within the data access layer. Establishing contact with the server and keeping it is the responsibility of the [singleton](https://en.wikipedia.org/wiki/Singleton_pattern) type [ChatClient](https://github.com/doklem/chatterbox/blob/master/Chatterbox.Client/DataAccess/Implementations/ChatClient.cs). Furthermore, it serves as a [facade](https://en.wikipedia.org/wiki/Facade_pattern) for the communication with the server. Obeying the [interface segregation principle](https://en.wikipedia.org/wiki/Interface_segregation_principle) each feature is exposed with its dedicated interface:
 
 * [IHostedService](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.hosting.ihostedservice)
