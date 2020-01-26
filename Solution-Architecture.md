@@ -37,7 +37,7 @@ Sources | Target Framework | Relevant Technologies
 
 Both sides do share this library with contracts for their communication. Since it has to be shared, it targets the lowest possible .NET Standard framework.
 
-The [ChatMessage](https://github.com/doklem/chatterbox/tree/master/Chatterbox.Contracts/Messages/ChatMessage.ch) serves the client as model for its MVVM pattern and the server as data transfer object.
+The [ChatMessage](https://github.com/doklem/chatterbox/tree/master/Chatterbox.Contracts/Messages/ChatMessage.cs) serves the client as model for its MVVM pattern and the server as data transfer object.
 
 ## Server
 
